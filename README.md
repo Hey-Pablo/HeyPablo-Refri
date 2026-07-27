@@ -2,6 +2,10 @@
 
 Landing Page interativa desenvolvida com **HTML**, **CSS** e **JavaScript** durante meus estudos de Front-end.
 
+## 🌐 Demo
+
+https://hey-pablo.github.io/HeyPablo-Refri/
+
 ## 🚀 Tecnologias
 
 - HTML5
@@ -21,10 +25,6 @@ Landing Page interativa desenvolvida com **HTML**, **CSS** e **JavaScript** dura
 ### 🍊 Laranja
 
 ![Laranja](./img/Print-Laranja.png)
-
-## 🌐 Demo
-
-https://hey-pablo.github.io/HeyPablo-Refri/
 
 ## 👨‍💻 Autor
 
